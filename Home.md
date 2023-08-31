@@ -147,4 +147,5 @@ of the scenarios separately.
 - Connection to `Supabase.Realtime` is, by default, not enabled automatically, this can be changed in options.
 - When logging in using the `Supabase.Auth` (Gotrue) client, state is managed internally. The currently logged in user's token will be passed to all the Supabase features automatically (via header injection).
 - Token refresh enabled by default and is handled by a timer on the Gotrue client.
-- Client libraries [listed above](#status) have additional information in their readme files.
+- Client libraries [listed above](#next-steps) have additional information in their readme files.
+- The brave may find [generated api documentation from the xml comments](https://supabase-community.github.io/supabase-csharp/api/Supabase.html) useful.
