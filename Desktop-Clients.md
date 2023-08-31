@@ -50,7 +50,7 @@ dotnet add package supabase-csharp
 ```
 
 Many IDEs also provide a way to install NuGet packages. If you are using Unity you can check out
-the [Unity specific instructions](Unity.md).
+the [Unity specific instructions](https://github.com/supabase-community/supabase-csharp/wiki/Unity).
 
 ### Projects defaulting to `System.Text.Json` (i.e. Blazor WASM)
 
