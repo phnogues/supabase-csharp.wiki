@@ -23,9 +23,9 @@ with the specific details required by your UI framework.
 
 Typical areas where you may need to adapt the library include:
 
-- [Session Persistence](SessionPersistence.md) - basically, where to store the JWT token (usually on disk)
+- [Session Persistence](https://github.com/supabase-community/supabase-csharp/wiki/Authorization-with-Gotrue#session-persistence) - basically, where to store the JWT token (usually on disk)
   so the user doesn't have to log in again every time they start the app.
-- [Network Awareness/Offline Support](OfflineSupport.md) - updating the client to handle
+- [Network Awareness/Offline Support](https://github.com/supabase-community/supabase-csharp/wiki/Authorization-with-Gotrue#offline-support) - updating the client to handle
   network connectivity changes and to handle offline operations.
 
 ## Brief Note on .NET Versions
