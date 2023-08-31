@@ -78,9 +78,9 @@ is designed to be used in trusted clients ONLY.**
 Given that the configuration is pretty different depending on the scenario, we'll cover each
 of the scenarios separately.
 
-- [Unity](Unity.md)
-- [Desktop Clients](DesktopClients.md)
-- [Server-Side Applications](ServerSideApplications.md)
+- [Unity](https://github.com/supabase-community/supabase-csharp/wiki/Unity)
+- [Desktop Clients](https://github.com/supabase-community/supabase-csharp/wiki/Desktop-Clients)
+- [Server-Side Applications](https://github.com/supabase-community/supabase-csharp/wiki/Server-Side-Applications)
 
 To use this library on the Supabase Hosted service but separately from the `supabase-csharp`, you'll need to specify
 your url and public key like so:
