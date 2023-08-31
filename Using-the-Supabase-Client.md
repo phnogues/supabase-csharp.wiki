@@ -1,5 +1,3 @@
-### Using the Client
-
 As for actually using the client, each service is listed as a property on `Supabase.Client`. Some services have helpers to make interactions easier. Properties are provided for every client in the event that advanced customization of the client is needed.
 
 1. `Supabase.Postgrest`
