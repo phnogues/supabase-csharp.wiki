@@ -1,7 +1,7 @@
 The Client works with Unity. You can find an example of a session persistence
 implementation for Unity at this [gist](https://gist.github.com/wiverson/fbb07498743dff19b72c9c58599931e9).
 
-## Key Project Setup Details
+# Key Project Setup Details
 
 UniTask is included in the project to help with async/await support. You don't want your game UI to lock up waiting for
 network requests, so you'll have to get into the weeds on async/await.
@@ -16,7 +16,7 @@ reported setting custom ProGuard configurations also works.
 Depending on your project, you may want to add Proguard rules to your project.
 See [more info here](https://github.com/supabase-community/supabase-csharp/issues/87).
 
-## Update and Dirty Flags
+# Update and Dirty Flags
 
 Often you may want to perform the following steps:
 
@@ -32,13 +32,13 @@ as async. So, to solve this we have to perform the following steps:
   information back to the calling class, either by setting the data to a field/property or via a callback.
 - In the Update loop, check to see if the result data is set. If so, update the UI as appropriate.
 
-## Notifications and Debug Info
+# Notifications and Debug Info
 
 You'll want to have some mechanism for sending notifications to the user when events occur. For example, when the
 application boots up you'll likely want to refresh the user's session. That's an async request, so you'll want to have a
 mechanism for posting the notification back to both the user and/or the application itself.
 
-## Session Persistence
+# Session Persistence
 
 Note that for a variety of reasons you should only use local device preferences (e.g. screen resolution) with
 PlayerPrefs. PlayerPrefs has a number of limitations, including only supporting access via the user thread.
@@ -50,13 +50,13 @@ system access. This also has the side-effect of reducing the surface area of the
 A session is a JWT and is roughly analogous to a cookie. If you am want to increase the security of the session storage
 see suggestions under Save Password below.
 
-## Network Status and Caching Data
+# Network Status and Caching Data
 
 You'll want to take the Supabase client offline when the user doesn't have a network connection to avoid accidentally
 signing the user out. In addition you may want to limit the operations a user can perform when the network goes
 online/offline.
 
-## Unit Testing
+# Unit Testing
 
 Testing your Supabase integration is much, much easier if you can develop test cases that run in Unity and/or NUnit.
 Unfortunately, as of this writing async test cases seem to only work with prerelease versions of the Unity Test
