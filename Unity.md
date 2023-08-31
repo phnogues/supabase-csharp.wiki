@@ -1,5 +1,3 @@
-# Unity Support
-
 The Client works with Unity. You can find an example of a session persistence
 implementation for Unity at this [gist](https://gist.github.com/wiverson/fbb07498743dff19b72c9c58599931e9).
 
@@ -177,5 +175,5 @@ This is only necessary if you plan to support native Sign in with Apple. You can
 
 8. You should be able to start working with Supabase!
 
-For next steps, check out the [Desktop Clients](DesktopClients.md) documentation to see
+For next steps, check out the [Desktop Clients](https://github.com/supabase-community/supabase-csharp/wiki/Desktop-Clients) documentation to see
 an example of setting up a Supabase manager.
