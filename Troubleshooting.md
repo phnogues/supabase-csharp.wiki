@@ -1,6 +1,3 @@
-
-# Troubleshooting
-
 **Q: I've created a User but while attempting to log in it throws an exception:**
 
 A: Provided the credentials are correct, make sure that the User has also confirmed their email.
