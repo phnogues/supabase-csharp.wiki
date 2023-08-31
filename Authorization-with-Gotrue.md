@@ -64,8 +64,8 @@ internal bool SaveSession(Session session)
 }
 ```
 
-You can find other sample implementations in the [Unity](Unity.md)
-and [Desktop Clients](DesktopClients.md) documentation.
+You can find other sample implementations in the [Unity](https://github.com/supabase-community/supabase-csharp/wiki/Unity)
+and [Desktop Clients](https://github.com/supabase-community/supabase-csharp/wiki/Desktop-Clients) documentation.
 
 # Updated Refresh Token Handling
 
