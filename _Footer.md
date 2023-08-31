@@ -1,0 +1,1 @@
+Much of this documentation has been generously supplied by [@wiverson](https://github.com/wiverson) with the help of the Supabase C# community. A big thank you to all for making the Supabase C# libraries viable!
