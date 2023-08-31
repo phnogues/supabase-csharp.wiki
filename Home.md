@@ -19,27 +19,13 @@ create a project, grab the .NET connection string, and use it as you would any o
 However, Supabase also provides a number of other services that are useful for building applications
 and services. These include:
 
-- Authentication ([GoTrue](https://github.com/supabase/gotrue))
-- PostgREST ([REST API](https://postgrest.org/en/stable/))
-- [Realtime](https://github.com/supabase/realtime)
-- [Storage](https://github.com/supabase/storage-api)
-- [Edge Functions](https://github.com/supabase/edge-runtime)
-
-Authentication is provided by GoTrue, which is a JWT-based authentication service. It provides
-a number of features, including email/password authentication, OAuth, password resets, email
-verification, and more. In addition, you can use it to handle the native Sign in With Apple and
-Sign in With Google authentication systems.
-
-PostgREST is a REST API that is automatically generated from your database schema. It provides
-a number of features, including filtering, sorting, and more.
-
-Realtime is a service that provides realtime updates to your database. It is based on Postgres
+- **Authentication ([GoTrue](https://github.com/supabase/gotrue))** is provided by GoTrue, which is a JWT-based authentication service. It provides a number of features, including email/password authentication, OAuth, password resets, email verification, and more. In addition, you can use it to handle the native Sign in With Apple and Sign in With Google authentication systems.
+- **PostgREST ([REST API](https://postgrest.org/en/stable/))** is a REST API that is automatically generated from your database schema. It provides a number of features, including filtering, sorting, and more.
+- **[Realtime](https://github.com/supabase/realtime)** is a service that provides realtime updates to your database. It is based on Postgres
 LISTEN/NOTIFY and WebSockets.
-
-Storage is a service that provides a simple interface for storing files. It is based on Postgres
+- **[Storage](https://github.com/supabase/storage-api)** is a service that provides a simple interface for storing files. It is based on Postgres
 and provides a number of features, including file versioning, metadata, and more.
-
-Edge Functions is a service that provides a way to run serverless functions on the edge.
+- **[Edge Functions](https://github.com/supabase/edge-runtime)** is a service that provides a way to run serverless functions on the edge.
 
 The Supabase C# library provides a wrapper around the various REST APIs provided by Supabase and
 the various server components (e.g. GoTrue, Realtime, etc.). It also provides a number of
@@ -48,7 +34,7 @@ flow easier.
 
 Care has been taken to mirror, as much as possible, the [Javascript Supabase API](https://github.com/supabase/supabase-js). As this is an unofficial client, there are times where this client lags behind the offical client. **If there are missing features, please open an issue or pull request!**
 
-# Using the Client (Basic Concepts)
+## Considerations
 
 There are two main ways to access your Supabase instance - either via an "untrusted" client
 (e.g. Unity or some other mobile/desktop client) or a "trusted" client (e.g. a server-side application).
@@ -72,15 +58,6 @@ with the private API key.
 
 **Remember - the public key is designed to be used in untrusted clients, while the private key
 is designed to be used in trusted clients ONLY.**
-
-## Next Steps
-
-Given that the configuration is pretty different depending on the scenario, we'll cover each
-of the scenarios separately.
-
-- [Unity](https://github.com/supabase-community/supabase-csharp/wiki/Unity)
-- [Desktop Clients](https://github.com/supabase-community/supabase-csharp/wiki/Desktop-Clients)
-- [Server-Side Applications](https://github.com/supabase-community/supabase-csharp/wiki/Server-Side-Applications)
 
 To use this library on the Supabase Hosted service but separately from the `supabase-csharp`, you'll need to specify
 your url and public key like so:
@@ -107,6 +84,8 @@ var user = await client.SignUp("new-user@example.com");
 var options = new StatelessClientOptions { Url = "https://example.com/api" }
 await new StatelessClient().SignUp("new-user@example.com", options);
 ```
+
+# Using the Client
 
 As for actually using the client, each service is listed as a property on `Supabase.Client`. Some services have helpers to make interactions easier. Properties are provided for every client in the event that advanced customization of the client is needed.
 
@@ -151,6 +130,15 @@ await supabase.From<TModel>().On(ListenType.All, (sender, response) =>
     Debug.WriteLine($"[{response.Event}]:{response.Topic}:{response.Payload.Data}");
 });
 ```
+
+# Next Steps
+
+Given that the configuration is pretty different depending on the scenario, we'll cover each
+of the scenarios separately.
+
+- [Unity](https://github.com/supabase-community/supabase-csharp/wiki/Unity)
+- [Desktop Clients](https://github.com/supabase-community/supabase-csharp/wiki/Desktop-Clients)
+- [Server-Side Applications](https://github.com/supabase-community/supabase-csharp/wiki/Server-Side-Applications)
 
 # More Tips
 
