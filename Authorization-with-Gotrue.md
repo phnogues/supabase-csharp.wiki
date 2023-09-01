@@ -196,6 +196,8 @@ what's going on in a way that you can monitor even in a non-debug build.
 This might be as simple as writing to a user-accessible file or perhaps
 involving presenting a debug console in the UI in some fasion.
 
+If you run into issues, you may find this [tech note from Apple on Sign in with Apple error messages](https://developer.apple.com/documentation/technotes/tn3107-resolving-sign-in-with-apple-response-errors) helpful.
+
 ## Native Sign in with Apple via Unity
 
 You can use native Sign in with Apple functionality by [installing a plugin](https://github.com/lupidan/apple-signin-unity).
