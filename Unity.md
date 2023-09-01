@@ -10,8 +10,16 @@ Install the Unity-specific version of the NewtonSoft JSON libraries. This versio
 Unity.
 
 [Managed stripping is set to off/minimal](https://docs.unity3d.com/Manual/ManagedCodeStripping.html). This is mainly to
-avoid issues around code stripping removing constructors for JSON-related operations and reflection. Some users have
-reported setting custom ProGuard configurations also works.
+avoid issues around code stripping removing constructors for JSON-related operations and reflection. You may also wish to set custom ProGuard configurations:
+
+```
+-keepattributes Signature
+-keepattributes Annotation
+-keepattributes EnclosingMethod
+-keepattributes InnerClasses
+```
+
+Tip: Make sure you have the Internet property set as "required" in Unity player settings - otherwise you may get errors targeting Android. - [kaushalkumar86](https://github.com/kaushalkumar86)
 
 Depending on your project, you may want to add Proguard rules to your project.
 See [more info here](https://github.com/supabase-community/supabase-csharp/issues/87).
