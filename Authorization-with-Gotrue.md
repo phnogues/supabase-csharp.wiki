@@ -8,9 +8,11 @@ destruction. `ClientOptions` exposes properties that allow these to be specified
 In the event these are specified and the `AutoRefreshToken` option is set, as the `Client` Initializes, it will also
 attempt to retrieve, set, and refresh an existing session.
 
-# Xamarin Example
+# MAUI/Xamarin Examples
 
-Using `Xamarin.Essentials` in `Xamarin.Forms`, this might look like:
+[Phantom-KNA](https://github.com/Phantom-KNA) made [an example of using Auth with Xamarin Forms/Maui](https://gist.github.com/Phantom-KNA/0eabbbe52076370489d0ecbf73f0a6c6).
+
+Alternatively, using `Xamarin.Essentials` in `Xamarin.Forms`, this might look like:
 
 ```c#
 // This is a method you add your application launch/setup
