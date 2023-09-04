@@ -30,7 +30,7 @@ Tip: Make sure you have the Internet property set as "required" in Unity player 
 Depending on your project, you may want to add Proguard rules to your project.
 See [more info here](https://github.com/supabase-community/supabase-csharp/issues/87).
 
-# Update and Dirty Flags
+## Update and Dirty Flags
 
 Often you may want to perform the following steps:
 
@@ -46,13 +46,13 @@ as async. So, to solve this we have to perform the following steps:
   information back to the calling class, either by setting the data to a field/property or via a callback.
 - In the Update loop, check to see if the result data is set. If so, update the UI as appropriate.
 
-# Notifications and Debug Info
+## Notifications and Debug Info
 
 You'll want to have some mechanism for sending notifications to the user when events occur. For example, when the
 application boots up you'll likely want to refresh the user's session. That's an async request, so you'll want to have a
 mechanism for posting the notification back to both the user and/or the application itself.
 
-# Session Persistence
+## Session Persistence
 
 Note that for a variety of reasons you should only use local device preferences (e.g. screen resolution) with
 PlayerPrefs. PlayerPrefs has a number of limitations, including only supporting access via the user thread.
@@ -64,13 +64,13 @@ system access. This also has the side-effect of reducing the surface area of the
 A session is a JWT and is roughly analogous to a cookie. If you am want to increase the security of the session storage
 see suggestions under Save Password below.
 
-# Network Status and Caching Data
+## Network Status and Caching Data
 
 You'll want to take the Supabase client offline when the user doesn't have a network connection to avoid accidentally
 signing the user out. In addition you may want to limit the operations a user can perform when the network goes
 online/offline.
 
-# Unit Testing
+## Unit Testing
 
 Testing your Supabase integration is much, much easier if you can develop test cases that run in Unity and/or NUnit.
 Unfortunately, as of this writing async test cases seem to only work with prerelease versions of the Unity Test
@@ -83,7 +83,7 @@ the Setup and Teardown methods cannot be declared as async and will fail.
 You are encouraged to voice your support for a full 2.0 release of the Unity Test framework with full async support on
 the forum.
 
-# Implementing Save Password
+## Implementing Save Password
 
 Implementing save password functionality can be a nice way to streamline the user experience. However, this can present
 a security risk if not implemented correctly. This is complicated by the lack of portable system level secure storage.
@@ -99,7 +99,7 @@ In this scenario, a hostile actor would have to have access to the key, the salt
 This level of access probably means the device is completely compromised (eg on the level of a key logger or network
 root certificate), which is usually out of scope for most applications.
 
-# Complex Local Cache
+## Complex Local Cache
 
 If you would like to add more comprehensive support for local SQL storage of cached data, check out SQLite. There are a
 variety of different options for setting up SQLite on Unity depending on your target platforms.
@@ -136,16 +136,17 @@ You can add a version flag if you want to grab a specific version (e.g. `-Versio
 
 Here are the core Supabase libraries:
 
-- supabase-storage-csharp.1.4.0
-- supabase-csharp.0.13.1
-- supabase-core.0.0.3
-- realtime-csharp.6.0.4
-- postgrest-csharp.3.2.5
-- gotrue-csharp.4.2.1
 - functions-csharp.1.3.1
+- gotrue-csharp.4.2.1
+- postgrest-csharp.3.2.5
+- realtime-csharp.6.0.4
+- supabase-core.0.0.3
+- supabase-csharp.0.13.1
+- supabase-storage-csharp.1.4.0
 
 Here are the only required supporting libraries as of this writing:
 
+- JWTDecoder.0.9.2
 - MimeMapping.2.0.0
 - System.Reactive.5.0.0
 - System.Threading.4.3.0
@@ -153,10 +154,11 @@ Here are the only required supporting libraries as of this writing:
 - System.Threading.Tasks.4.3.0
 - System.Threading.Tasks.Extensions.4.5.4
 - Websocket.Client.4.6.1
-- JWTDecoder.0.9.2
 
 The rest of the libraries (mostly various System libraries) are already included in Unity
-or are otherwise not required - in fact, some of them will actively conflict with Unity provided libraries.
+or are otherwise not required - in fact, some of them will actively conflict with Unity provided libraries and cause
+errors (e.g. [this issue](https://github.com/supabase-community/supabase-csharp/issues/104). Notably, sometimes
+those errors will only appear when you attempt a build.
 
 4. Install the Unity-specific version of the NewtonSoft JSON libraries. This version is specifically designed to work
    with Unity.
