@@ -1,5 +1,11 @@
-The Client works with Unity. You can find an example of a session persistence
-implementation for Unity at this [gist](https://gist.github.com/wiverson/fbb07498743dff19b72c9c58599931e9).
+
+# Easy Mode Version
+
+[Clone off this template](https://github.com/wiverson/supabase-unity-template).
+
+This template includes an example of Unity-friendly session persistence as well as async/await usage.
+
+Step-by-step instructions for installation from scratch are included below. You may find it helpful to clone off a copy of the template, verify that it runs, and then do the step-by-step install from scratch and verify that things are moving along as you expect.
 
 # Key Project Setup Details
 
@@ -150,7 +156,7 @@ Here are the only required supporting libraries as of this writing:
 - JWTDecoder.0.9.2
 
 The rest of the libraries (mostly various System libraries) are already included in Unity
-or are otherwise not required.
+or are otherwise not required - in fact, some of them will actively conflict with Unity provided libraries.
 
 4. Install the Unity-specific version of the NewtonSoft JSON libraries. This version is specifically designed to work
    with Unity.
