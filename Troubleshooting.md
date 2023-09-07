@@ -16,3 +16,7 @@ that comes back and use that to see if the user is confirmed.
 You might find it easiest to do something like create and deploy a
 simple [SvelteKit](https://kit.svelte.dev/) or even a very basic
 pure [JavaScript](https://github.com/supabase/examples-archive/tree/main/supabase-js-v1/auth/javascript-auth) project to handle email verification.
+
+**Q: I'm not sure about async/await...?**
+
+A: The library makes extensive use of async/await. Here's a [great video on async/await](https://www.youtube.com/watch?v=J0mcYVxJEl0) in C#.
