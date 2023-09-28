@@ -1,1 +1,0 @@
-- [CHANGELOG](https://github.com/supabase-community/supabase-csharp/blob/master/CHANGELOG.md)
